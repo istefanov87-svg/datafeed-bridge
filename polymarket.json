@@ -1,0 +1,3985 @@
+{
+  "source": "polymarket",
+  "generated": "2026-12-05T10:37:31.745302+00:00",
+  "count": 90,
+  "min_volume": 25000.0,
+  "markets": [
+    {
+      "title": "Democratic Presidential Nominee 2028",
+      "slug": "democratic-presidential-nominee-2028",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "volume": 1336546699.0,
+      "liquidity": 65792489.0,
+      "end_date": "2028-11-08T04:59:00Z",
+      "categories": [
+        "United States",
+        "Elections",
+        "Politics",
+        "US Election",
+        "World Elections",
+        "Earn 3.25%",
+        "Primaries",
+        "Parent For Derivative",
+        "2028 Election"
+      ],
+      "outcomes": [
+        {
+          "name": "Jon Ossoff",
+          "prob": 0.2095
+        },
+        {
+          "name": "Alexandria Ocasio-Cortez",
+          "prob": 0.1705
+        },
+        {
+          "name": "Gavin Newsom",
+          "prob": 0.1005
+        },
+        {
+          "name": "Pete Buttigieg",
+          "prob": 0.0585
+        },
+        {
+          "name": "Kamala Harris",
+          "prob": 0.0545
+        },
+        {
+          "name": "Josh Shapiro",
+          "prob": 0.047
+        },
+        {
+          "name": "Raphael Warnock",
+          "prob": 0.0355
+        },
+        {
+          "name": "Andy Beshear",
+          "prob": 0.0315
+        }
+      ]
+    },
+    {
+      "title": "Presidential Election Winner 2028",
+      "slug": "presidential-election-winner-2028",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "volume": 749720413.0,
+      "liquidity": 53208970.0,
+      "end_date": "2028-11-08T04:59:00Z",
+      "categories": [
+        "President",
+        "United States",
+        "US Election",
+        "Elections",
+        "Politics",
+        "World Elections",
+        "Global Elections",
+        "Earn 3.25%",
+        "Main Election",
+        "Parent For Derivative",
+        "2028 Election"
+      ],
+      "outcomes": [
+        {
+          "name": "Jon Ossoff",
+          "prob": 0.1565
+        },
+        {
+          "name": "Alexandria Ocasio-Cortez",
+          "prob": 0.1055
+        },
+        {
+          "name": "Marco Rubio",
+          "prob": 0.0965
+        },
+        {
+          "name": "JD Vance",
+          "prob": 0.0935
+        },
+        {
+          "name": "Gavin Newsom",
+          "prob": 0.071
+        },
+        {
+          "name": "Ron DeSantis",
+          "prob": 0.0565
+        },
+        {
+          "name": "Pete Buttigieg",
+          "prob": 0.0385
+        },
+        {
+          "name": "Kamala Harris",
+          "prob": 0.034
+        }
+      ]
+    },
+    {
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "volume": 747090015.0,
+      "liquidity": 32859357.0,
+      "end_date": "2028-11-08T04:59:00Z",
+      "categories": [
+        "United States",
+        "Politics",
+        "US Election",
+        "Elections",
+        "World Elections",
+        "Global Elections",
+        "Earn 3.25%",
+        "Primaries",
+        "Parent For Derivative",
+        "2028 Election"
+      ],
+      "outcomes": [
+        {
+          "name": "Robert F. Kennedy Jr.",
+          "prob": 0.49
+        },
+        {
+          "name": "J.D. Vance",
+          "prob": 0.314
+        },
+        {
+          "name": "Marco Rubio",
+          "prob": 0.2
+        },
+        {
+          "name": "Ron DeSantis",
+          "prob": 0.1625
+        },
+        {
+          "name": "Tucker Carlson",
+          "prob": 0.0365
+        },
+        {
+          "name": "John McEntee",
+          "prob": 0.0365
+        },
+        {
+          "name": "Ted Cruz",
+          "prob": 0.0285
+        },
+        {
+          "name": "Thomas Massie",
+          "prob": 0.0215
+        }
+      ]
+    },
+    {
+      "title": "Next French Presidential Election",
+      "slug": "next-french-presidential-election",
+      "url": "https://polymarket.com/event/next-french-presidential-election",
+      "volume": 194336271.0,
+      "liquidity": 30303733.0,
+      "end_date": "2027-04-19T03:59:00Z",
+      "categories": [
+        "French Election",
+        "Main Election",
+        "France",
+        "World",
+        "Politics",
+        "Global Elections",
+        "Elections",
+        "French Elections",
+        "World Elections"
+      ],
+      "outcomes": [
+        {
+          "name": "Marine Le Pen",
+          "prob": 0.4495
+        },
+        {
+          "name": "David Lisnard",
+          "prob": 0.3145
+        },
+        {
+          "name": "Jean-Luc M\u00e9lenchon",
+          "prob": 0.145
+        },
+        {
+          "name": "Fran\u00e7ois Hollande",
+          "prob": 0.0425
+        },
+        {
+          "name": "\u00c9douard Philippe",
+          "prob": 0.0205
+        },
+        {
+          "name": "Dominique de Villepin",
+          "prob": 0.0135
+        },
+        {
+          "name": "Jordan Bardella",
+          "prob": 0.0125
+        },
+        {
+          "name": "Rapha\u00ebl Glucksmann",
+          "prob": 0.0095
+        }
+      ]
+    },
+    {
+      "title": "Netanyahu out by...?",
+      "slug": "netanyahu-out-before-2027",
+      "url": "https://polymarket.com/event/netanyahu-out-before-2027",
+      "volume": 126259508.0,
+      "liquidity": 301765.0,
+      "end_date": "2027-07-01T03:59:00Z",
+      "categories": [
+        "Geopolitics",
+        "World",
+        "Middle East",
+        "Israel",
+        "Politics",
+        "Earn 3.25%",
+        "Israel Election"
+      ],
+      "outcomes": [
+        {
+          "name": "March 31, 2027",
+          "prob": 0.92
+        },
+        {
+          "name": "June 30, 2027",
+          "prob": 0.92
+        },
+        {
+          "name": "December 31, 2026",
+          "prob": 0.865
+        },
+        {
+          "name": "December 20, 2026",
+          "prob": 0.825
+        },
+        {
+          "name": "December 13, 2026",
+          "prob": 0.615
+        },
+        {
+          "name": "December 6, 2026",
+          "prob": 0.0245
+        },
+        {
+          "name": "May 31",
+          "prob": 0.0
+        },
+        {
+          "name": "July 31",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "What price will Bitcoin hit in 2026?",
+      "slug": "what-price-will-bitcoin-hit-before-2027",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "volume": 111380068.0,
+      "liquidity": 3757222.0,
+      "end_date": "2027-01-01T05:00:00Z",
+      "categories": [
+        "Bitcoin",
+        "Yearly",
+        "Hit Price",
+        "Crypto Prices",
+        "Crypto",
+        "Earn 3.25%"
+      ],
+      "outcomes": [
+        {
+          "name": "\u2193 60,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 85,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 80,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 75,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 70,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 65,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 65,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 60,000",
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "title": "Fed Decision in December?",
+      "slug": "fed-decision-in-december-20260729232808632",
+      "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+      "volume": 106709422.0,
+      "liquidity": 4014639.0,
+      "end_date": "2026-12-10T04:59:00Z",
+      "categories": [
+        "Fed",
+        "fomc",
+        "Trump",
+        "Economy",
+        "Fed Rates",
+        "Kevin Warsh",
+        "Global Rates",
+        "Economic Policy",
+        "Macro Indicators",
+        "Recurring"
+      ],
+      "outcomes": [
+        {
+          "name": "25 bps increase",
+          "prob": 0.9665
+        },
+        {
+          "name": "No change",
+          "prob": 0.0185
+        },
+        {
+          "name": "50+ bps increase",
+          "prob": 0.0115
+        },
+        {
+          "name": "25 bps decrease",
+          "prob": 0.0025
+        },
+        {
+          "name": "50+ bps decrease",
+          "prob": 0.0005
+        }
+      ]
+    },
+    {
+      "title": "Venezuela leader end of 2026?",
+      "slug": "venezuela-leader-end-of-2026",
+      "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
+      "volume": 102372245.0,
+      "liquidity": 2807294.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Trump-Machado",
+        "Rewards 20, 4.5, 50",
+        "Venezuela",
+        "Trump",
+        "Politics",
+        "Geopolitics",
+        "maduro"
+      ],
+      "outcomes": [
+        {
+          "name": "Nicol\u00e1s Maduro",
+          "prob": 0.9455
+        },
+        {
+          "name": "Delcy Rodr\u00edguez",
+          "prob": 0.055
+        },
+        {
+          "name": "No Head of State",
+          "prob": 0.0045
+        },
+        {
+          "name": "Edmundo Gonz\u00e1lez",
+          "prob": 0.0015
+        },
+        {
+          "name": "Mar\u00eda Corina Machado",
+          "prob": 0.0005
+        },
+        {
+          "name": "Diosdado Cabello Rond\u00f3n",
+          "prob": 0.0005
+        },
+        {
+          "name": "Dinorah Figuera",
+          "prob": 0.0005
+        },
+        {
+          "name": "Donald Trump",
+          "prob": 0.0005
+        }
+      ]
+    },
+    {
+      "title": "Prime Minister of Israel after the next election?",
+      "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+      "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+      "volume": 101857506.0,
+      "liquidity": 5455108.0,
+      "end_date": "2026-10-28T03:59:00Z",
+      "categories": [
+        "Main Election",
+        "Israel Election",
+        "Politics",
+        "Middle East",
+        "Israel",
+        "Geopolitics",
+        "Elections",
+        "World",
+        "Global Elections",
+        "World Elections",
+        "Trump-Netanyahu"
+      ],
+      "outcomes": [
+        {
+          "name": "Gadi Eizenkot",
+          "prob": 0.8925
+        },
+        {
+          "name": "Benjamin Netanyahu",
+          "prob": 0.1015
+        },
+        {
+          "name": "Naftali Bennett",
+          "prob": 0.0025
+        },
+        {
+          "name": "Avigdor Lieberman",
+          "prob": 0.0015
+        },
+        {
+          "name": "Yair Lapid",
+          "prob": 0.0005
+        },
+        {
+          "name": "Benny Gantz",
+          "prob": 0.0005
+        },
+        {
+          "name": "Yossi Cohen",
+          "prob": 0.0005
+        },
+        {
+          "name": "Yair Golan",
+          "prob": 0.0005
+        }
+      ]
+    },
+    {
+      "title": "UEFA Champions League: 2027 Champion",
+      "slug": "uefa-champions-league-2027-champion-20260701202025549",
+      "url": "https://polymarket.com/event/uefa-champions-league-2027-champion-20260701202025549",
+      "volume": 83008067.0,
+      "liquidity": 10976526.0,
+      "end_date": "2027-06-20T03:59:00Z",
+      "categories": [
+        "UCL",
+        "Soccer",
+        "Sports",
+        "Champions League",
+        "UCL Matchday"
+      ],
+      "outcomes": [
+        {
+          "name": "Other",
+          "prob": 0.5
+        },
+        {
+          "name": "Team H",
+          "prob": 0.5
+        },
+        {
+          "name": "Team I",
+          "prob": 0.5
+        },
+        {
+          "name": "Team J",
+          "prob": 0.5
+        },
+        {
+          "name": "Team K",
+          "prob": 0.5
+        },
+        {
+          "name": "Team L",
+          "prob": 0.5
+        },
+        {
+          "name": "Barcelona",
+          "prob": 0.195
+        },
+        {
+          "name": "Paris Saint-Germain",
+          "prob": 0.175
+        }
+      ]
+    },
+    {
+      "title": "Will the U.S. invade Iran before 2027?",
+      "slug": "will-the-us-invade-iran-before-2027",
+      "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+      "volume": 82718250.0,
+      "liquidity": 185980.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Military Strikes",
+        "Politics",
+        "Geopolitics",
+        "World",
+        "Middle East",
+        "Israel",
+        "Iran",
+        "Trump",
+        "U.S. x Iran",
+        "Macro Geopolitics"
+      ],
+      "outcomes": [
+        {
+          "name": "Will the U.S. invade Iran before 2027?",
+          "prob": 0.0375
+        }
+      ]
+    },
+    {
+      "title": "Will the US confirm that aliens exist by...?",
+      "slug": "will-the-us-confirm-that-aliens-exist-before-2027",
+      "url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027",
+      "volume": 81070272.0,
+      "liquidity": 1502408.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Aliens",
+        "Politics",
+        "Culture",
+        "Science"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31",
+          "prob": 0.0145
+        },
+        {
+          "name": "April 30",
+          "prob": 0.0
+        },
+        {
+          "name": "June 30",
+          "prob": 0.0
+        },
+        {
+          "name": "September 30",
+          "prob": 0.0
+        },
+        {
+          "name": "May 31",
+          "prob": 0.0
+        },
+        {
+          "name": "October 31",
+          "prob": 0.0
+        },
+        {
+          "name": "March 31",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Kharg Island no longer under Iranian control by...?",
+      "slug": "kharg-island-no-longer-under-iranian-control-by-march-31",
+      "url": "https://polymarket.com/event/kharg-island-no-longer-under-iranian-control-by-march-31",
+      "volume": 77934797.0,
+      "liquidity": 138996.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Iran Regime",
+        "Iran",
+        "Mojtaba Khamenei",
+        "Khamenei",
+        "Geopolitics",
+        "Kharg Island",
+        "Strait of Hormuz",
+        "U.S. x Iran",
+        "Iran Ceasefire",
+        "Oil"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31",
+          "prob": 0.0165
+        },
+        {
+          "name": "July 31",
+          "prob": 0.0
+        },
+        {
+          "name": "June 24",
+          "prob": 0.0
+        },
+        {
+          "name": "August 31",
+          "prob": 0.0
+        },
+        {
+          "name": "September 30",
+          "prob": 0.0
+        },
+        {
+          "name": "October 31",
+          "prob": 0.0
+        },
+        {
+          "name": "March 31",
+          "prob": 0.0
+        },
+        {
+          "name": "April 30",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Pro Football: 2027 Champion",
+      "slug": "pro-football-2027-champion-20260729185915366",
+      "url": "https://polymarket.com/event/pro-football-2027-champion-20260729185915366",
+      "volume": 76294215.0,
+      "liquidity": 7399811.0,
+      "end_date": "2027-04-01T03:59:00Z",
+      "categories": [
+        "Sports",
+        "NFL",
+        "football",
+        "Super Bowl",
+        "Team Futures",
+        "NFL Gameday"
+      ],
+      "outcomes": [
+        {
+          "name": "San Francisco 49ers",
+          "prob": 0.2205
+        },
+        {
+          "name": "Buffalo Bills",
+          "prob": 0.175
+        },
+        {
+          "name": "Kansas City Chiefs",
+          "prob": 0.0975
+        },
+        {
+          "name": "Jacksonville Jaguars",
+          "prob": 0.0885
+        },
+        {
+          "name": "Chicago Bears",
+          "prob": 0.086
+        },
+        {
+          "name": "Cincinnati Bengals",
+          "prob": 0.0725
+        },
+        {
+          "name": "Minnesota Vikings",
+          "prob": 0.0495
+        },
+        {
+          "name": "Denver Broncos",
+          "prob": 0.0385
+        }
+      ]
+    },
+    {
+      "title": "Will Jesus Christ return before 2027?",
+      "slug": "will-jesus-christ-return-before-2027",
+      "url": "https://polymarket.com/event/will-jesus-christ-return-before-2027",
+      "volume": 70283090.0,
+      "liquidity": 832310.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Parent For Derivative",
+        "Culture"
+      ],
+      "outcomes": [
+        {
+          "name": "Will Jesus Christ return before 2027?",
+          "prob": 0.0065
+        }
+      ]
+    },
+    {
+      "title": "Israel x Iran ceasefire continues through...?",
+      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "volume": 66294869.0,
+      "liquidity": 543066.0,
+      "end_date": "2026-12-31T20:29:00Z",
+      "categories": [
+        "Iran",
+        "Israel",
+        "Geopolitics",
+        "Israel x Iran",
+        "Israel Election",
+        "Iran Ceasefire"
+      ],
+      "outcomes": [
+        {
+          "name": "July 18",
+          "prob": 1.0
+        },
+        {
+          "name": "July 20",
+          "prob": 1.0
+        },
+        {
+          "name": "July 22",
+          "prob": 1.0
+        },
+        {
+          "name": "July 25",
+          "prob": 1.0
+        },
+        {
+          "name": "July 31",
+          "prob": 1.0
+        },
+        {
+          "name": "August 15",
+          "prob": 1.0
+        },
+        {
+          "name": "August 31",
+          "prob": 1.0
+        },
+        {
+          "name": "July 23",
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "title": "How many Fed rate cuts in 2026?",
+      "slug": "how-many-fed-rate-cuts-in-2026",
+      "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
+      "volume": 56900549.0,
+      "liquidity": 3076573.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Rewards 200, 4.5, 50 Deprec",
+        "Fed Rates",
+        "Economic Policy",
+        "Fed",
+        "Business",
+        "Economy",
+        "Finance",
+        "Kevin Warsh"
+      ],
+      "outcomes": [
+        {
+          "name": "0 (0 bps)",
+          "prob": 0.99
+        },
+        {
+          "name": "1 (25 bps)",
+          "prob": 0.0035
+        },
+        {
+          "name": "3 (75 bps)",
+          "prob": 0.0025
+        },
+        {
+          "name": "2 (50 bps)",
+          "prob": 0.0015
+        },
+        {
+          "name": "4 (100 bps)",
+          "prob": 0.0005
+        },
+        {
+          "name": "5 (125 bps)",
+          "prob": 0.0005
+        },
+        {
+          "name": "6 (150 bps)",
+          "prob": 0.0005
+        },
+        {
+          "name": "7 (175 bps)",
+          "prob": 0.0005
+        }
+      ]
+    },
+    {
+      "title": "US announces end of Iranian blockade by...?",
+      "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+      "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+      "volume": 56656063.0,
+      "liquidity": 477142.0,
+      "end_date": "2027-04-01T03:59:00Z",
+      "categories": [
+        "Iran",
+        "Trump",
+        "Blockade",
+        "Politics",
+        "Shipping",
+        "Peace Deal",
+        "Geopolitics",
+        "U.S. x Iran",
+        "Strait of Hormuz",
+        "Oil",
+        "Iran Ceasefire"
+      ],
+      "outcomes": [
+        {
+          "name": "March 31",
+          "prob": 0.395
+        },
+        {
+          "name": "February 28",
+          "prob": 0.295
+        },
+        {
+          "name": "January 31",
+          "prob": 0.155
+        },
+        {
+          "name": "December 31",
+          "prob": 0.075
+        },
+        {
+          "name": "December 15",
+          "prob": 0.0245
+        },
+        {
+          "name": "July 24",
+          "prob": 0.0
+        },
+        {
+          "name": "July 31",
+          "prob": 0.0
+        },
+        {
+          "name": "August 15",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Will China invade Taiwan by end of 2026?",
+      "slug": "will-china-invade-taiwan-before-2027",
+      "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
+      "volume": 48205711.0,
+      "liquidity": 207650.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Politics",
+        "World",
+        "Geopolitics",
+        "Foreign Policy",
+        "China",
+        "Earn 3.25%"
+      ],
+      "outcomes": [
+        {
+          "name": "Will China invade Taiwan by end of 2026?",
+          "prob": 0.0165
+        }
+      ]
+    },
+    {
+      "title": "NBA: 2027 Champion",
+      "slug": "nba-2027-champion",
+      "url": "https://polymarket.com/event/nba-2027-champion",
+      "volume": 45976721.0,
+      "liquidity": 10662978.0,
+      "end_date": "2027-07-01T03:59:00Z",
+      "categories": [
+        "NBA Finals",
+        "NBA",
+        "Sports",
+        "Basketball",
+        "NBA Tip-Off"
+      ],
+      "outcomes": [
+        {
+          "name": "San Antonio Spurs",
+          "prob": 0.255
+        },
+        {
+          "name": "Oklahoma City Thunder",
+          "prob": 0.105
+        },
+        {
+          "name": "Philadelphia 76ers",
+          "prob": 0.1035
+        },
+        {
+          "name": "Minnesota Timberwolves",
+          "prob": 0.0885
+        },
+        {
+          "name": "Boston Celtics",
+          "prob": 0.075
+        },
+        {
+          "name": "New York Knicks",
+          "prob": 0.075
+        },
+        {
+          "name": "Houston Rockets",
+          "prob": 0.0575
+        },
+        {
+          "name": "Los Angeles Lakers",
+          "prob": 0.0415
+        }
+      ]
+    },
+    {
+      "title": "Iran leader end of 2026?",
+      "slug": "iran-leader-end-of-2026",
+      "url": "https://polymarket.com/event/iran-leader-end-of-2026",
+      "volume": 41619076.0,
+      "liquidity": 1890235.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Middle East",
+        "Iran",
+        "World",
+        "Geopolitics",
+        "Politics",
+        "Iran Regime",
+        "Rewards 50, 4.5, 100 Deprec"
+      ],
+      "outcomes": [
+        {
+          "name": "Mojtaba Khamenei",
+          "prob": 0.9665
+        },
+        {
+          "name": "No Head of State",
+          "prob": 0.0125
+        },
+        {
+          "name": "Alireza Arafi",
+          "prob": 0.0075
+        },
+        {
+          "name": "Reza Pahlavi",
+          "prob": 0.0065
+        },
+        {
+          "name": "Muhammad Mirbaqiri",
+          "prob": 0.0015
+        },
+        {
+          "name": "Sadegh Larijani",
+          "prob": 0.0015
+        },
+        {
+          "name": "Masoud Pezeshkian",
+          "prob": 0.0015
+        },
+        {
+          "name": "Ahmad Vahidi",
+          "prob": 0.0015
+        }
+      ]
+    },
+    {
+      "title": "Putin out as President of Russia by...?",
+      "slug": "putin-out-before-2027",
+      "url": "https://polymarket.com/event/putin-out-before-2027",
+      "volume": 33895281.0,
+      "liquidity": 498335.0,
+      "end_date": "2027-07-01T03:59:00Z",
+      "categories": [
+        "putin",
+        "Geopolitics",
+        "Ukraine",
+        "Politics",
+        "World",
+        "Russia",
+        "Earn 3.25%"
+      ],
+      "outcomes": [
+        {
+          "name": "June 30, 2027",
+          "prob": 0.085
+        },
+        {
+          "name": "March 31, 2027",
+          "prob": 0.045
+        },
+        {
+          "name": "December 31, 2026",
+          "prob": 0.0195
+        },
+        {
+          "name": "July 31, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "August 31, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "September 30, 2026",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Will the Iranian regime fall before 2027?",
+      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+      "volume": 31580796.0,
+      "liquidity": 368209.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Reza Pahlavi",
+        "Iran Regime",
+        "Iran",
+        "Israel",
+        "World",
+        "Trump",
+        "Khamenei",
+        "Geopolitics",
+        "Politics",
+        "Middle East"
+      ],
+      "outcomes": [
+        {
+          "name": "Will the Iranian regime fall before 2027?",
+          "prob": 0.0175
+        }
+      ]
+    },
+    {
+      "title": "Iran leadership change by...?",
+      "slug": "iran-leadership-change-by",
+      "url": "https://polymarket.com/event/iran-leadership-change-by",
+      "volume": 31302467.0,
+      "liquidity": 178207.0,
+      "end_date": "2028-01-01T04:59:00Z",
+      "categories": [
+        "Politics",
+        "Iran",
+        "Iran Regime",
+        "Geopolitics",
+        "Mojtaba",
+        "ayatollah",
+        "Khamenei",
+        "Mojtaba Khamenei",
+        "Khamenei out",
+        "Mojtaba out"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2027",
+          "prob": 0.24
+        },
+        {
+          "name": "June 30, 2027",
+          "prob": 0.195
+        },
+        {
+          "name": "March 31, 2027",
+          "prob": 0.11
+        },
+        {
+          "name": "December 31, 2026",
+          "prob": 0.042
+        },
+        {
+          "name": "September 30, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "July 31, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "August 31, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "August 15, 2026",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "EPL: 2027 Champion",
+      "slug": "epl-2027-champion-20260701200428749",
+      "url": "https://polymarket.com/event/epl-2027-champion-20260701200428749",
+      "volume": 27446439.0,
+      "liquidity": 10785381.0,
+      "end_date": "2027-06-15T03:59:00Z",
+      "categories": [
+        "EPL",
+        "Soccer",
+        "Sports"
+      ],
+      "outcomes": [
+        {
+          "name": "Arsenal",
+          "prob": 0.695
+        },
+        {
+          "name": "Team A",
+          "prob": 0.5
+        },
+        {
+          "name": "Team B",
+          "prob": 0.5
+        },
+        {
+          "name": "Team C",
+          "prob": 0.5
+        },
+        {
+          "name": "Other",
+          "prob": 0.5
+        },
+        {
+          "name": "Liverpool",
+          "prob": 0.1505
+        },
+        {
+          "name": "Manchester City",
+          "prob": 0.082
+        },
+        {
+          "name": "Brighton",
+          "prob": 0.0435
+        }
+      ]
+    },
+    {
+      "title": "When will Bitcoin hit $150k?",
+      "slug": "when-will-bitcoin-hit-150k",
+      "url": "https://polymarket.com/event/when-will-bitcoin-hit-150k",
+      "volume": 27422469.0,
+      "liquidity": 238426.0,
+      "end_date": "2027-01-01T05:00:00Z",
+      "categories": [
+        "Bitcoin",
+        "Crypto",
+        "Crypto Prices",
+        "Price Milestone"
+      ],
+      "outcomes": [
+        {
+          "name": "by December 31, 2027",
+          "prob": 0.155
+        },
+        {
+          "name": "by June 30, 2027",
+          "prob": 0.12
+        },
+        {
+          "name": "by September 30, 2027",
+          "prob": 0.115
+        },
+        {
+          "name": "by March 31, 2027",
+          "prob": 0.043
+        },
+        {
+          "name": "by December 31, 2026",
+          "prob": 0.006
+        },
+        {
+          "name": "by September 30, 2025",
+          "prob": 0.0
+        },
+        {
+          "name": "by December 31, 2025",
+          "prob": 0.0
+        },
+        {
+          "name": "by March 31, 2026",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Clarity Act (H.R.3633) signed into law in 2026?",
+      "slug": "clarity-act-signed-into-law-in-2026",
+      "url": "https://polymarket.com/event/clarity-act-signed-into-law-in-2026",
+      "volume": 26023373.0,
+      "liquidity": 126168.0,
+      "end_date": "2027-01-01T05:00:00Z",
+      "categories": [
+        "Crypto",
+        "Trump",
+        "Politics",
+        "us law",
+        "Crypto Legal",
+        "Clarity Act"
+      ],
+      "outcomes": [
+        {
+          "name": "Clarity Act (H.R.3633) signed into law in 2026?",
+          "prob": 0.0065
+        }
+      ]
+    },
+    {
+      "title": "What price will Ethereum hit in 2026?",
+      "slug": "what-price-will-ethereum-hit-before-2027",
+      "url": "https://polymarket.com/event/what-price-will-ethereum-hit-before-2027",
+      "volume": 22867805.0,
+      "liquidity": 1891940.0,
+      "end_date": "2027-01-01T05:00:00Z",
+      "categories": [
+        "Ethereum",
+        "Hit Price",
+        "Crypto Prices",
+        "Yearly",
+        "Crypto",
+        "Earn 3.25%"
+      ],
+      "outcomes": [
+        {
+          "name": "\u2191 2,750",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 2,500",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 2,250",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 2,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 1,750",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 1,750",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 1,750",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 2,000",
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "title": "Will Reza Pahlavi enter Iran by...?",
+      "slug": "will-reza-pahlavi-enter-iran-by-june-30",
+      "url": "https://polymarket.com/event/will-reza-pahlavi-enter-iran-by-june-30",
+      "volume": 22502113.0,
+      "liquidity": 122713.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "shah",
+        "Reza Pahlavi",
+        "Iran Regime",
+        "Iran",
+        "World",
+        "Middle East",
+        "Israel",
+        "Geopolitics"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31",
+          "prob": 0.01
+        },
+        {
+          "name": "June 30",
+          "prob": 0.0
+        },
+        {
+          "name": "January 31",
+          "prob": 0.0
+        },
+        {
+          "name": "March 31",
+          "prob": 0.0
+        },
+        {
+          "name": "February 28",
+          "prob": 0.0
+        },
+        {
+          "name": "April 30",
+          "prob": 0.0
+        },
+        {
+          "name": "May 31",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Highest grossing movie in 2026?",
+      "slug": "highest-grossing-movie-in-2026",
+      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
+      "volume": 20429492.0,
+      "liquidity": 5111352.0,
+      "end_date": "2027-01-08T04:59:00Z",
+      "categories": [
+        "Rewards 20, 4.5, 50",
+        "The Odyssey",
+        "Culture",
+        "Movies",
+        "Spider-Man"
+      ],
+      "outcomes": [
+        {
+          "name": "Spider-Man: Brand New Day",
+          "prob": 0.77
+        },
+        {
+          "name": "Avengers: Doomsday",
+          "prob": 0.214
+        },
+        {
+          "name": "Wicked: For Good",
+          "prob": 0.0005
+        },
+        {
+          "name": "Wuthering Heights",
+          "prob": 0.0005
+        },
+        {
+          "name": "Scream 7",
+          "prob": 0.0005
+        },
+        {
+          "name": "Michael",
+          "prob": 0.0005
+        },
+        {
+          "name": "Star Wars: The Mandalorian and Grogu",
+          "prob": 0.0005
+        },
+        {
+          "name": "Toy Story 5",
+          "prob": 0.0005
+        }
+      ]
+    },
+    {
+      "title": "Strait of Hormuz traffic returns to normal by December 31?",
+      "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+      "url": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+      "volume": 18725841.0,
+      "liquidity": 285964.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Politics",
+        "ships",
+        "Geopolitics",
+        "Economy",
+        "Iran Ceasefire",
+        "Iran",
+        "transit",
+        "Hormuz",
+        "Strait of Hormuz",
+        "Recurring",
+        "Oil",
+        "Macro Single"
+      ],
+      "outcomes": [
+        {
+          "name": "December 15",
+          "prob": 0.5
+        },
+        {
+          "name": "Strait of Hormuz traffic returns to normal by December 31?",
+          "prob": 0.0155
+        }
+      ]
+    },
+    {
+      "title": "Bab el-Mandeb Strait effectively closed by...?",
+      "slug": "bab-el-mandeb-strait-effectively-closed-by",
+      "url": "https://polymarket.com/event/bab-el-mandeb-strait-effectively-closed-by",
+      "volume": 18430799.0,
+      "liquidity": 179994.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Politics",
+        "houthi",
+        "Iran",
+        "traffic",
+        "Strait of Hormuz",
+        "Oil",
+        "Geopolitics",
+        "Regional Spillover",
+        "Shipping",
+        "red sea",
+        "cape of good hope",
+        "Houthis",
+        "Yemen",
+        "Economy"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31",
+          "prob": 0.028
+        },
+        {
+          "name": "November 30",
+          "prob": 0.0025
+        },
+        {
+          "name": "May 31",
+          "prob": 0.0
+        },
+        {
+          "name": "June 30",
+          "prob": 0.0
+        },
+        {
+          "name": "September 30",
+          "prob": 0.0
+        },
+        {
+          "name": "June 15",
+          "prob": 0.0
+        },
+        {
+          "name": "June 22",
+          "prob": 0.0
+        },
+        {
+          "name": "July 31",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Xi Jinping out before 2027?",
+      "slug": "xi-jinping-out-before-2027",
+      "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
+      "volume": 17997030.0,
+      "liquidity": 327002.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "HFC",
+        "Geopolitics",
+        "World",
+        "world affairs",
+        "Earn 3.25%"
+      ],
+      "outcomes": [
+        {
+          "name": "Xi Jinping out before 2027?",
+          "prob": 0.0155
+        }
+      ]
+    },
+    {
+      "title": "Trump out as President before 2027?",
+      "slug": "trump-out-as-president-before-2027",
+      "url": "https://polymarket.com/event/trump-out-as-president-before-2027",
+      "volume": 16108180.0,
+      "liquidity": 221566.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Politics",
+        "Trump",
+        "Geopolitics",
+        "Elections",
+        "Epstein",
+        "Post Election"
+      ],
+      "outcomes": [
+        {
+          "name": "Trump out as President before 2027?",
+          "prob": 0.0175
+        }
+      ]
+    },
+    {
+      "title": "NATO x Russia military clash by...?",
+      "slug": "nato-x-russia-military-clash-in-2025",
+      "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025",
+      "volume": 14116313.0,
+      "liquidity": 45320.0,
+      "end_date": "2027-01-03T04:59:00Z",
+      "categories": [
+        "NATO",
+        "Trump Presidency",
+        "Trump",
+        "Russia",
+        "Geopolitics",
+        "World",
+        "Ukraine"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31",
+          "prob": 0.12
+        },
+        {
+          "name": "December 31, 2025",
+          "prob": 0.0
+        },
+        {
+          "name": "October 31",
+          "prob": 0.0
+        },
+        {
+          "name": "August 31",
+          "prob": 0.0
+        },
+        {
+          "name": "March 31",
+          "prob": 0.0
+        },
+        {
+          "name": "June 30",
+          "prob": 0.0
+        },
+        {
+          "name": "November 30",
+          "prob": 0.0
+        },
+        {
+          "name": "November 15",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Largest Company end of December 2026?",
+      "slug": "largest-company-end-of-december-2026",
+      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
+      "volume": 12848652.0,
+      "liquidity": 1505300.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Economy",
+        "Business",
+        "Finance",
+        "Tech",
+        "Big Tech",
+        "Recurring",
+        "AI Bubble",
+        "Jensen Huang"
+      ],
+      "outcomes": [
+        {
+          "name": "Apple",
+          "prob": 0.9665
+        },
+        {
+          "name": "NVIDIA",
+          "prob": 0.026
+        },
+        {
+          "name": "Alphabet",
+          "prob": 0.005
+        },
+        {
+          "name": "Microsoft",
+          "prob": 0.0025
+        },
+        {
+          "name": "Tesla",
+          "prob": 0.0015
+        },
+        {
+          "name": "Saudi Aramco",
+          "prob": 0.0005
+        },
+        {
+          "name": "Amazon",
+          "prob": 0.0005
+        },
+        {
+          "name": "SpaceX",
+          "prob": 0.0005
+        }
+      ]
+    },
+    {
+      "title": "Iran full airspace closure by...?",
+      "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
+      "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+      "volume": 12672232.0,
+      "liquidity": 80763.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Iran",
+        "close",
+        "U.S. x Iran",
+        "Israel x Iran",
+        "Iran Ceasefire",
+        "Geopolitics"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2026",
+          "prob": 0.08
+        },
+        {
+          "name": "December 15, 2026",
+          "prob": 0.0585
+        },
+        {
+          "name": "June 30",
+          "prob": 0.0
+        },
+        {
+          "name": "July 15",
+          "prob": 0.0
+        },
+        {
+          "name": "July 31",
+          "prob": 0.0
+        },
+        {
+          "name": "August 31",
+          "prob": 0.0
+        },
+        {
+          "name": "July 21",
+          "prob": 0.0
+        },
+        {
+          "name": "July 24",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Next Prime Minister of Spain?",
+      "slug": "next-prime-minister-of-spain-20260625005215443",
+      "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443",
+      "volume": 12239487.0,
+      "liquidity": 6102630.0,
+      "end_date": "2026-11-30T04:59:00Z",
+      "categories": [
+        "Spain",
+        "Politics",
+        "Elections",
+        "parliament",
+        "Main Election",
+        "Pedro Sanchez",
+        "Global Elections",
+        "Spain Elections",
+        "World Elections"
+      ],
+      "outcomes": [
+        {
+          "name": "Alberto N\u00fa\u00f1ez Feij\u00f3o",
+          "prob": 0.9685
+        },
+        {
+          "name": "Person H",
+          "prob": 0.5
+        },
+        {
+          "name": "Person I",
+          "prob": 0.5
+        },
+        {
+          "name": "Person J",
+          "prob": 0.5
+        },
+        {
+          "name": "Person K",
+          "prob": 0.5
+        },
+        {
+          "name": "Person L",
+          "prob": 0.5
+        },
+        {
+          "name": "Person M",
+          "prob": 0.5
+        },
+        {
+          "name": "Person N",
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "title": "Russia x Ukraine ceasefire agreement by...?",
+      "slug": "russia-x-ukraine-ceasefire-agreement-by",
+      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
+      "volume": 12150181.0,
+      "liquidity": 1467216.0,
+      "end_date": "2027-07-01T03:59:00Z",
+      "categories": [
+        "Politics",
+        "Russia",
+        "Ukraine Peace Deal",
+        "Geopolitics",
+        "putin",
+        "zelensky",
+        "zelenskyy",
+        "Ukraine",
+        "Trump"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2027",
+          "prob": 0.675
+        },
+        {
+          "name": "November 30, 2027",
+          "prob": 0.66
+        },
+        {
+          "name": "October 31, 2027",
+          "prob": 0.65
+        },
+        {
+          "name": "September 30, 2027",
+          "prob": 0.635
+        },
+        {
+          "name": "August 31, 2027",
+          "prob": 0.59
+        },
+        {
+          "name": "July 31, 2027",
+          "prob": 0.565
+        },
+        {
+          "name": "June 30, 2027",
+          "prob": 0.535
+        },
+        {
+          "name": "May 31, 2027",
+          "prob": 0.495
+        }
+      ]
+    },
+    {
+      "title": "Will Reza Pahlavi lead Iran in 2026?",
+      "slug": "will-reza-pahlavi-lead-iran-in-2026",
+      "url": "https://polymarket.com/event/will-reza-pahlavi-lead-iran-in-2026",
+      "volume": 11944851.0,
+      "liquidity": 147459.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Iran",
+        "shah",
+        "Geopolitics",
+        "Politics",
+        "Reza Pahlavi",
+        "Iran Regime"
+      ],
+      "outcomes": [
+        {
+          "name": "Will Reza Pahlavi lead Iran in 2026?",
+          "prob": 0.008
+        }
+      ]
+    },
+    {
+      "title": "Will the US acquire part of Greenland in 2026?",
+      "slug": "will-the-us-acquire-any-part-of-greenland-in-2026",
+      "url": "https://polymarket.com/event/will-the-us-acquire-any-part-of-greenland-in-2026",
+      "volume": 11118956.0,
+      "liquidity": 83558.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Davos",
+        "Politics",
+        "Trump",
+        "Geopolitics",
+        "Greenland"
+      ],
+      "outcomes": [
+        {
+          "name": "Will the US acquire part of Greenland in 2026?",
+          "prob": 0.0145
+        }
+      ]
+    },
+    {
+      "title": "Predict.fun FDV above ___ one day after launch?",
+      "slug": "predictfun-fdv-above-one-day-after-launch",
+      "url": "https://polymarket.com/event/predictfun-fdv-above-one-day-after-launch",
+      "volume": 11111340.0,
+      "liquidity": 402962.0,
+      "end_date": "2028-01-01T05:00:00Z",
+      "categories": [
+        "Crypto",
+        "FDV",
+        "Pre-Market",
+        "Predict.fun"
+      ],
+      "outcomes": [
+        {
+          "name": "$50M",
+          "prob": 0.948
+        },
+        {
+          "name": "$100M",
+          "prob": 0.9435
+        },
+        {
+          "name": "$200M",
+          "prob": 0.8825
+        },
+        {
+          "name": "$300M",
+          "prob": 0.8335
+        },
+        {
+          "name": "$400M",
+          "prob": 0.8325
+        },
+        {
+          "name": "$500M",
+          "prob": 0.814
+        },
+        {
+          "name": "$600M",
+          "prob": 0.7795
+        },
+        {
+          "name": "$800M",
+          "prob": 0.625
+        }
+      ]
+    },
+    {
+      "title": "Will Anthropic\u2019s valuation hit __ by December 31?",
+      "slug": "will-anthropics-valuation-hit-by-december-31",
+      "url": "https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31",
+      "volume": 11022746.0,
+      "liquidity": 364550.0,
+      "end_date": "2027-01-05T04:59:00Z",
+      "categories": [
+        "Finance",
+        "Privates",
+        "llm",
+        "Anthropic",
+        "Dario Amodei",
+        "Claude",
+        "Big Tech",
+        "AI",
+        "Anthropic IPO",
+        "Recurring",
+        "AI Bubble"
+      ],
+      "outcomes": [
+        {
+          "name": "\u2191$1.5T",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191$1.25T",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191$1.1T",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191$1.0T",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191$1.6T",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193$1.25T",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193$1.0T",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191$1.75T",
+          "prob": 0.79
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin all time high by ___?",
+      "slug": "bitcoin-all-time-high-by",
+      "url": "https://polymarket.com/event/bitcoin-all-time-high-by",
+      "volume": 10766463.0,
+      "liquidity": 163585.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Price Milestone",
+        "Bitcoin",
+        "Crypto Prices",
+        "Crypto",
+        "ATH"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2026",
+          "prob": 0.0055
+        },
+        {
+          "name": "March 31, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "June 30, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "September 30, 2026",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "LALIGA: 2027 Champion",
+      "slug": "laliga-2027-champion-20260701200737375",
+      "url": "https://polymarket.com/event/laliga-2027-champion-20260701200737375",
+      "volume": 10013199.0,
+      "liquidity": 5882728.0,
+      "end_date": "2027-06-15T03:59:00Z",
+      "categories": [
+        "Soccer",
+        "Sports",
+        "La Liga"
+      ],
+      "outcomes": [
+        {
+          "name": "Barcelona",
+          "prob": 0.775
+        },
+        {
+          "name": "Team A",
+          "prob": 0.5
+        },
+        {
+          "name": "Team B",
+          "prob": 0.5
+        },
+        {
+          "name": "Other",
+          "prob": 0.5
+        },
+        {
+          "name": "Real Madrid",
+          "prob": 0.165
+        },
+        {
+          "name": "Atl\u00e9tico Madrid",
+          "prob": 0.0125
+        },
+        {
+          "name": "Alav\u00e9s",
+          "prob": 0.0015
+        },
+        {
+          "name": "Betis",
+          "prob": 0.0015
+        }
+      ]
+    },
+    {
+      "title": "Measles cases in U.S. in 2026?",
+      "slug": "measles-cases-in-us-in-2026",
+      "url": "https://polymarket.com/event/measles-cases-in-us-in-2026",
+      "volume": 8533807.0,
+      "liquidity": 35344.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Rewards 20, 4.5, 50",
+        "Climate & Science",
+        "Weather",
+        "Pandemics",
+        "Science",
+        "Recurring",
+        "Measles"
+      ],
+      "outcomes": [
+        {
+          "name": "\u21913.5k",
+          "prob": 1.0
+        },
+        {
+          "name": "\u21914.5k",
+          "prob": 1.0
+        },
+        {
+          "name": "\u21914.5k",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191500",
+          "prob": 1.0
+        },
+        {
+          "name": "\u21911k",
+          "prob": 1.0
+        },
+        {
+          "name": "\u21912k",
+          "prob": 1.0
+        },
+        {
+          "name": "\u21915k",
+          "prob": 1.0
+        },
+        {
+          "name": "\u21914.75k",
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "title": "US military action against Cuba by...?",
+      "slug": "us-strike-on-cuba-by",
+      "url": "https://polymarket.com/event/us-strike-on-cuba-by",
+      "volume": 7837930.0,
+      "liquidity": 27989.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Cuba",
+        "Venezuela",
+        "Geopolitics"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31",
+          "prob": 0.077
+        },
+        {
+          "name": "January 31",
+          "prob": 0.0
+        },
+        {
+          "name": "March 31",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "IPOs before 2027?",
+      "slug": "ipos-before-2027",
+      "url": "https://polymarket.com/event/ipos-before-2027",
+      "volume": 7819770.0,
+      "liquidity": 159001.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Business",
+        "Big Tech",
+        "IPOs",
+        "Finance",
+        "Recurring"
+      ],
+      "outcomes": [
+        {
+          "name": "Cerebras",
+          "prob": 1.0
+        },
+        {
+          "name": "Anthropic",
+          "prob": 1.0
+        },
+        {
+          "name": "SpaceX",
+          "prob": 1.0
+        },
+        {
+          "name": "Wealthfront",
+          "prob": 1.0
+        },
+        {
+          "name": "Once Upon a Farm",
+          "prob": 1.0
+        },
+        {
+          "name": "SHEIN",
+          "prob": 1.0
+        },
+        {
+          "name": "Celonis",
+          "prob": 0.0435
+        },
+        {
+          "name": "Applied Intuition",
+          "prob": 0.0335
+        }
+      ]
+    },
+    {
+      "title": "Will Satoshi move any Bitcoin by...?",
+      "slug": "will-satoshi-move-any-bitcoin-in-2026",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
+      "volume": 7720824.0,
+      "liquidity": 78898.0,
+      "end_date": "2028-01-01T04:59:00Z",
+      "categories": [
+        "Crypto Culture",
+        "Cryptography",
+        "Crypto",
+        "Bitcoin",
+        "Satoshi"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2027",
+          "prob": 0.215
+        },
+        {
+          "name": "June 30, 2027",
+          "prob": 0.205
+        },
+        {
+          "name": "December 31, 2026",
+          "prob": 0.1415
+        }
+      ]
+    },
+    {
+      "title": "What will the Fed rate be at the end of 2026?",
+      "slug": "what-will-the-fed-rate-be-at-the-end-of-2026",
+      "url": "https://polymarket.com/event/what-will-the-fed-rate-be-at-the-end-of-2026",
+      "volume": 7408404.0,
+      "liquidity": 344401.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Fed Rates",
+        "Economic Policy",
+        "Trump",
+        "Fed",
+        "Politics",
+        "Fed Chair",
+        "Kevin Warsh"
+      ],
+      "outcomes": [
+        {
+          "name": "4.25%",
+          "prob": 0.9615
+        },
+        {
+          "name": "\u2265 4.5%",
+          "prob": 0.017
+        },
+        {
+          "name": "4.0%",
+          "prob": 0.015
+        },
+        {
+          "name": "1.25",
+          "prob": 0.0025
+        },
+        {
+          "name": "3.75%",
+          "prob": 0.0015
+        },
+        {
+          "name": "\u22641.0%",
+          "prob": 0.0015
+        },
+        {
+          "name": "2.0%",
+          "prob": 0.0015
+        },
+        {
+          "name": "2.25%",
+          "prob": 0.0005
+        }
+      ]
+    },
+    {
+      "title": "Crude Oil all time high by...?",
+      "slug": "crude-oil-all-time-high-by",
+      "url": "https://polymarket.com/event/crude-oil-all-time-high-by",
+      "volume": 7296201.0,
+      "liquidity": 479592.0,
+      "end_date": "2027-04-01T03:59:00Z",
+      "categories": [
+        "Oil",
+        "Geopolitics",
+        "Commodities",
+        "Finance",
+        "Iran"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2027",
+          "prob": 0.31
+        },
+        {
+          "name": "September 30, 2027",
+          "prob": 0.23
+        },
+        {
+          "name": "June 30, 2027",
+          "prob": 0.18
+        },
+        {
+          "name": "March 31, 2027",
+          "prob": 0.105
+        },
+        {
+          "name": "December 31",
+          "prob": 0.0155
+        },
+        {
+          "name": "December 18",
+          "prob": 0.008
+        },
+        {
+          "name": "December 11",
+          "prob": 0.004
+        },
+        {
+          "name": "May 31",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Opensea FDV above ___ one day after launch?",
+      "slug": "opensea-fdv-above-one-day-after-launch",
+      "url": "https://polymarket.com/event/opensea-fdv-above-one-day-after-launch",
+      "volume": 7059643.0,
+      "liquidity": 202908.0,
+      "end_date": "2027-01-01T05:00:00Z",
+      "categories": [
+        "FDV",
+        "Crypto",
+        "Pre-Market"
+      ],
+      "outcomes": [
+        {
+          "name": "$500M ",
+          "prob": 0.037
+        },
+        {
+          "name": "$100M",
+          "prob": 0.026
+        },
+        {
+          "name": "$100M",
+          "prob": 0.0255
+        },
+        {
+          "name": "$5B",
+          "prob": 0.021
+        },
+        {
+          "name": "$3B",
+          "prob": 0.019
+        },
+        {
+          "name": "$300M",
+          "prob": 0.018
+        },
+        {
+          "name": "$1B",
+          "prob": 0.01
+        },
+        {
+          "name": "$2B",
+          "prob": 0.006
+        }
+      ]
+    },
+    {
+      "title": "Fed Decision in January?",
+      "slug": "fed-decision-in-january-20260729233815502",
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+      "volume": 6783767.0,
+      "liquidity": 615102.0,
+      "end_date": "2027-01-28T04:59:00Z",
+      "categories": [
+        "Fed",
+        "fomc",
+        "Trump",
+        "Economy",
+        "Fed Rates",
+        "Kevin Warsh",
+        "Global Rates",
+        "Economic Policy",
+        "Macro Indicators",
+        "Recurring"
+      ],
+      "outcomes": [
+        {
+          "name": "25 bps increase",
+          "prob": 0.535
+        },
+        {
+          "name": "No change",
+          "prob": 0.425
+        },
+        {
+          "name": "25 bps decrease",
+          "prob": 0.0155
+        },
+        {
+          "name": "50+ bps increase",
+          "prob": 0.0135
+        },
+        {
+          "name": "50+ bps decrease",
+          "prob": 0.0105
+        }
+      ]
+    },
+    {
+      "title": "Will US withdraw from NATO by...?",
+      "slug": "will-us-withdraw-from-nato-before-2027",
+      "url": "https://polymarket.com/event/will-us-withdraw-from-nato-before-2027",
+      "volume": 6415198.0,
+      "liquidity": 79159.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "NATO",
+        "Politics",
+        "World",
+        "Trump",
+        "Ukraine",
+        "Foreign Policy",
+        "Geopolitics",
+        "Greenland"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31",
+          "prob": 0.008
+        },
+        {
+          "name": "June 30",
+          "prob": 0.0
+        },
+        {
+          "name": "August 31",
+          "prob": 0.0
+        },
+        {
+          "name": "April 30",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Next Prime Minister of Serbia?",
+      "slug": "next-prime-minister-of-serbia-20260629223938642",
+      "url": "https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642",
+      "volume": 6412362.0,
+      "liquidity": 1190413.0,
+      "end_date": "2028-07-01T03:59:00Z",
+      "categories": [
+        "Serbia",
+        "Politics",
+        "Elections",
+        "Main Election",
+        "Global Elections",
+        "Serbia Elections",
+        "World Elections"
+      ],
+      "outcomes": [
+        {
+          "name": "Person U",
+          "prob": 0.5
+        },
+        {
+          "name": "Person V",
+          "prob": 0.5
+        },
+        {
+          "name": "Person W",
+          "prob": 0.5
+        },
+        {
+          "name": "Person X",
+          "prob": 0.5
+        },
+        {
+          "name": "Person Y",
+          "prob": 0.5
+        },
+        {
+          "name": "Person Z",
+          "prob": 0.5
+        },
+        {
+          "name": "Person AA",
+          "prob": 0.5
+        },
+        {
+          "name": "Person AB",
+          "prob": 0.5
+        }
+      ]
+    },
+    {
+      "title": "Will Russia invade a NATO country by...?",
+      "slug": "will-russia-invade-a-nato-country-in-2025",
+      "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025",
+      "volume": 5703781.0,
+      "liquidity": 72878.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Politics",
+        "World",
+        "Ukraine",
+        "Geopolitics",
+        "Poland",
+        "NATO"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2026",
+          "prob": 0.0115
+        },
+        {
+          "name": "December 31, 2025",
+          "prob": 0.0
+        },
+        {
+          "name": "June 30, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "September 30, 2026",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Which company has best AI model end of 2026?",
+      "slug": "which-company-has-best-ai-model-end-of-2026",
+      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+      "volume": 5664650.0,
+      "liquidity": 1807200.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Tech",
+        "AI",
+        "Grok",
+        "OpenAI",
+        "Anthropic",
+        "AI Rankings",
+        "Recurring",
+        "Claude Opus",
+        "GPT Releases"
+      ],
+      "outcomes": [
+        {
+          "name": "Google",
+          "prob": 0.845
+        },
+        {
+          "name": "Anthropic",
+          "prob": 0.125
+        },
+        {
+          "name": "OpenAI",
+          "prob": 0.0285
+        },
+        {
+          "name": "Meta",
+          "prob": 0.0065
+        },
+        {
+          "name": "Alibaba",
+          "prob": 0.0025
+        },
+        {
+          "name": "Z.ai",
+          "prob": 0.0015
+        },
+        {
+          "name": "xAI",
+          "prob": 0.0015
+        },
+        {
+          "name": "DeepSeek",
+          "prob": 0.0015
+        }
+      ]
+    },
+    {
+      "title": "Variational FDV above ___ one day after launch?",
+      "slug": "variational-fdv-above-one-day-after-launch",
+      "url": "https://polymarket.com/event/variational-fdv-above-one-day-after-launch",
+      "volume": 5427760.0,
+      "liquidity": 527106.0,
+      "end_date": "2028-01-01T05:00:00Z",
+      "categories": [
+        "FDV",
+        "Crypto",
+        "Pre-Market",
+        "Variational"
+      ],
+      "outcomes": [
+        {
+          "name": "$100M",
+          "prob": 0.9715
+        },
+        {
+          "name": "$200M",
+          "prob": 0.952
+        },
+        {
+          "name": "$300M",
+          "prob": 0.945
+        },
+        {
+          "name": "$500M",
+          "prob": 0.88
+        },
+        {
+          "name": "$800M",
+          "prob": 0.625
+        },
+        {
+          "name": "$1B",
+          "prob": 0.445
+        },
+        {
+          "name": "$1.5B",
+          "prob": 0.16
+        },
+        {
+          "name": "$2B",
+          "prob": 0.0775
+        }
+      ]
+    },
+    {
+      "title": "Will Samuel Alito announce his retirement by...?",
+      "slug": "will-samuel-alito-announce-his-retirement-by",
+      "url": "https://polymarket.com/event/will-samuel-alito-announce-his-retirement-by",
+      "volume": 5102039.0,
+      "liquidity": 92655.0,
+      "end_date": "2027-07-01T03:59:00Z",
+      "categories": [
+        "Politics",
+        "Supreme Court ",
+        "Courts",
+        "Alito",
+        "SCOTUS"
+      ],
+      "outcomes": [
+        {
+          "name": "June 30, 2027",
+          "prob": 0.095
+        },
+        {
+          "name": "December 31",
+          "prob": 0.0095
+        },
+        {
+          "name": "September 30",
+          "prob": 0.0
+        },
+        {
+          "name": "July 15",
+          "prob": 0.0
+        },
+        {
+          "name": "February 28",
+          "prob": 0.0
+        },
+        {
+          "name": "March 31",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+      "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "volume": 4865047.0,
+      "liquidity": 551976.0,
+      "end_date": "2026-12-31T20:29:00Z",
+      "categories": [
+        "Iran",
+        "Politics",
+        "ceasefire",
+        "Peace Deal",
+        "Geopolitics",
+        "U.S. x Iran",
+        "Iran Ceasefire"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31",
+          "prob": 0.78
+        },
+        {
+          "name": "November 30",
+          "prob": 0.457
+        },
+        {
+          "name": "November 22",
+          "prob": 0.0005
+        },
+        {
+          "name": "November 8",
+          "prob": 0.0
+        },
+        {
+          "name": "November 15",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "AI bubble burst by...?",
+      "slug": "ai-bubble-burst-by",
+      "url": "https://polymarket.com/event/ai-bubble-burst-by",
+      "volume": 4856215.0,
+      "liquidity": 54945.0,
+      "end_date": "2027-07-01T03:59:00Z",
+      "categories": [
+        "Business",
+        "Tech",
+        "Finance",
+        "Big Tech",
+        "AI Bubble"
+      ],
+      "outcomes": [
+        {
+          "name": "June 30, 2027",
+          "prob": 0.5
+        },
+        {
+          "name": "December 31, 2026",
+          "prob": 0.269
+        },
+        {
+          "name": "March 31, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "December 31, 2025",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Where will Zelenskyy and Putin meet next before 2027?",
+      "slug": "where-will-zelenskyy-and-putin-meet-next",
+      "url": "https://polymarket.com/event/where-will-zelenskyy-and-putin-meet-next",
+      "volume": 4754181.0,
+      "liquidity": 1168456.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Politics",
+        "Ukraine",
+        "Geopolitics",
+        "World",
+        "Trump"
+      ],
+      "outcomes": [
+        {
+          "name": "No meeting before 2027",
+          "prob": 0.9795
+        },
+        {
+          "name": "US",
+          "prob": 0.0045
+        },
+        {
+          "name": "Turkey",
+          "prob": 0.0015
+        },
+        {
+          "name": "Russia",
+          "prob": 0.0015
+        },
+        {
+          "name": "Italy / Vatican",
+          "prob": 0.0005
+        },
+        {
+          "name": "Ukraine",
+          "prob": 0.0005
+        },
+        {
+          "name": "China",
+          "prob": 0.0005
+        },
+        {
+          "name": "Qatar / UAE",
+          "prob": 0.0005
+        }
+      ]
+    },
+    {
+      "title": "Russia x Ukraine Ceasefire by...?",
+      "slug": "russia-x-ukraine-ceasefire-by",
+      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+      "volume": 4598485.0,
+      "liquidity": 380501.0,
+      "end_date": "2028-01-01T04:59:00Z",
+      "categories": [
+        "Geopolitics",
+        "Ukraine Peace Deal",
+        "putin",
+        "zelensky",
+        "Trump",
+        "Ukraine",
+        "zelenskyy"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2027",
+          "prob": 0.335
+        },
+        {
+          "name": "June 30, 2027",
+          "prob": 0.155
+        },
+        {
+          "name": "March 31, 2027",
+          "prob": 0.115
+        },
+        {
+          "name": "December 31",
+          "prob": 0.024
+        },
+        {
+          "name": "May 31",
+          "prob": 0.0
+        },
+        {
+          "name": "June 30",
+          "prob": 0.0
+        },
+        {
+          "name": "October 31",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Next leader out of power before 2027?",
+      "slug": "next-leader-out-of-power-before-2027-no-starmer-or-petro-20260630194619406",
+      "url": "https://polymarket.com/event/next-leader-out-of-power-before-2027-no-starmer-or-petro-20260630194619406",
+      "volume": 4556664.0,
+      "liquidity": 815566.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Starmer",
+        "Politics",
+        "Geopolitics",
+        "UK Labour Leadership"
+      ],
+      "outcomes": [
+        {
+          "name": "Netanyahu - Israel PM",
+          "prob": 0.81
+        },
+        {
+          "name": "None before 2027",
+          "prob": 0.125
+        },
+        {
+          "name": "S\u00e1nchez - Spanish PM",
+          "prob": 0.0145
+        },
+        {
+          "name": "Lecornu - France PM",
+          "prob": 0.0065
+        },
+        {
+          "name": "Abbas - President of Palestine",
+          "prob": 0.0065
+        },
+        {
+          "name": "Merz - German Chancellor",
+          "prob": 0.0055
+        },
+        {
+          "name": "Zelenskyy - Ukraine President",
+          "prob": 0.005
+        },
+        {
+          "name": "Erdo\u011fan - T\u00fcrkiye President",
+          "prob": 0.0035
+        }
+      ]
+    },
+    {
+      "title": "PGL Major Singapore 2026: Winner",
+      "slug": "pgl-major-singapore-2026-winner-1793811600000",
+      "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000",
+      "volume": 4349803.0,
+      "liquidity": 579833.0,
+      "end_date": "2026-12-15T04:59:00Z",
+      "categories": [
+        "CS2",
+        "Sports",
+        "Esports",
+        "counter strike 2",
+        "PGL Major Singapore 2026",
+        "props"
+      ],
+      "outcomes": [
+        {
+          "name": "A",
+          "prob": 0.5
+        },
+        {
+          "name": "B",
+          "prob": 0.5
+        },
+        {
+          "name": "C",
+          "prob": 0.5
+        },
+        {
+          "name": "D",
+          "prob": 0.5
+        },
+        {
+          "name": "E",
+          "prob": 0.5
+        },
+        {
+          "name": "Other",
+          "prob": 0.5
+        },
+        {
+          "name": "Vitality",
+          "prob": 0.245
+        },
+        {
+          "name": "FURIA",
+          "prob": 0.235
+        }
+      ]
+    },
+    {
+      "title": "Zelenskyy out as Ukraine president by end of 2026?",
+      "slug": "zelenskyy-out-as-ukraine-president-before-2027",
+      "url": "https://polymarket.com/event/zelenskyy-out-as-ukraine-president-before-2027",
+      "volume": 4197914.0,
+      "liquidity": 95583.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Ukraine",
+        "Geopolitics",
+        "World",
+        "Politics",
+        "Earn 3.25%"
+      ],
+      "outcomes": [
+        {
+          "name": "Zelenskyy out as Ukraine president by end of 2026?",
+          "prob": 0.0205
+        }
+      ]
+    },
+    {
+      "title": "TIME Person of the Year 2026",
+      "slug": "time-person-of-the-year-2026",
+      "url": "https://polymarket.com/event/time-person-of-the-year-2026",
+      "volume": 4130915.0,
+      "liquidity": 2152154.0,
+      "end_date": "2027-07-01T03:59:00Z",
+      "categories": [
+        "Culture",
+        "magazine",
+        "poty",
+        "Time POTY",
+        "Best of 2026"
+      ],
+      "outcomes": [
+        {
+          "name": "James Talarico",
+          "prob": 0.2295
+        },
+        {
+          "name": "Abdul El-Sayed",
+          "prob": 0.185
+        },
+        {
+          "name": "Scott Colom",
+          "prob": 0.175
+        },
+        {
+          "name": "Gina Hinojosa",
+          "prob": 0.165
+        },
+        {
+          "name": "Zohran Mamdani",
+          "prob": 0.155
+        },
+        {
+          "name": "Adam Hamilton",
+          "prob": 0.155
+        },
+        {
+          "name": "Jon Ossoff",
+          "prob": 0.145
+        },
+        {
+          "name": "Mary Peltola",
+          "prob": 0.145
+        }
+      ]
+    },
+    {
+      "title": "Fed rate cut by...?",
+      "slug": "fed-rate-cut-by-629",
+      "url": "https://polymarket.com/event/fed-rate-cut-by-629",
+      "volume": 3982025.0,
+      "liquidity": 70084.0,
+      "end_date": "2028-01-29T04:59:00Z",
+      "categories": [
+        "Fed",
+        "Fed Rates",
+        "Finance",
+        "Economy",
+        "Economic Policy",
+        "Kevin Warsh"
+      ],
+      "outcomes": [
+        {
+          "name": "July 2027 Meeting",
+          "prob": 0.46
+        },
+        {
+          "name": "June 2027 Meeting",
+          "prob": 0.31
+        },
+        {
+          "name": "April 2027 Meeting",
+          "prob": 0.245
+        },
+        {
+          "name": "March 2027 Meeting",
+          "prob": 0.085
+        },
+        {
+          "name": "January 2027 Meeting",
+          "prob": 0.0295
+        },
+        {
+          "name": "December 2026 Meeting",
+          "prob": 0.0035
+        },
+        {
+          "name": "January Meeting",
+          "prob": 0.0
+        },
+        {
+          "name": "March Meeting",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Will the U.S. invade Cuba in 2026?",
+      "slug": "will-the-us-invade-cuba-in-2026",
+      "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026",
+      "volume": 3875507.0,
+      "liquidity": 76097.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Cuba",
+        "Politics",
+        "Geopolitics",
+        "Venezuela"
+      ],
+      "outcomes": [
+        {
+          "name": "Will the U.S. invade Cuba in 2026?",
+          "prob": 0.0325
+        }
+      ]
+    },
+    {
+      "title": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
+      "slug": "cs2-navi-bb8-2026-12-05",
+      "url": "https://polymarket.com/event/cs2-navi-bb8-2026-12-05",
+      "volume": 3865223.0,
+      "liquidity": 1627745.0,
+      "end_date": "2026-12-05T14:20:00Z",
+      "categories": [
+        "Esports",
+        "counter strike 2",
+        "Games",
+        "Sports",
+        "PGL Major Singapore 2026",
+        "Swiss Stage",
+        "Stage 3",
+        "Swiss Round 4"
+      ],
+      "outcomes": [
+        {
+          "name": "Natus Vincere",
+          "prob": 0.9995
+        },
+        {
+          "name": "Natus Vincere",
+          "prob": 0.9995
+        },
+        {
+          "name": "Natus Vincere",
+          "prob": 0.9995
+        },
+        {
+          "name": "Under",
+          "prob": 0.9995
+        },
+        {
+          "name": "Natus Vincere",
+          "prob": 0.9995
+        },
+        {
+          "name": "Over",
+          "prob": 0.9995
+        },
+        {
+          "name": "BB Team",
+          "prob": 0.9995
+        },
+        {
+          "name": "Natus Vincere",
+          "prob": 0.9995
+        }
+      ]
+    },
+    {
+      "title": "What price will Bitcoin hit November 30-December 6?",
+      "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-november-30-december-6-2026",
+      "volume": 3829094.0,
+      "liquidity": 736213.0,
+      "end_date": "2026-12-07T05:00:00Z",
+      "categories": [
+        "Crypto",
+        "Crypto Prices",
+        "Recurring",
+        "Hide From New",
+        "Bitcoin",
+        "Weekly",
+        "Hit Price"
+      ],
+      "outcomes": [
+        {
+          "name": "\u2193 58,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 56,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 54,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 52,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 50,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 48,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 46,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 60,000",
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "title": "Jensen Huang out as NVIDIA CEO again by...?",
+      "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+      "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+      "volume": 3803378.0,
+      "liquidity": 300560.0,
+      "end_date": "2028-01-01T04:59:00Z",
+      "categories": [
+        "ceo",
+        "Tech",
+        "NVIDIA",
+        "resign",
+        "Finance",
+        "Big Tech",
+        "Business",
+        "Jensen Huang"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2027",
+          "prob": 0.525
+        },
+        {
+          "name": "June 30, 2027",
+          "prob": 0.44
+        },
+        {
+          "name": "March 31, 2027",
+          "prob": 0.375
+        },
+        {
+          "name": "December 31, 2026",
+          "prob": 0.173
+        }
+      ]
+    },
+    {
+      "title": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+      "slug": "cs2-one6-mouz-2026-12-05",
+      "url": "https://polymarket.com/event/cs2-one6-mouz-2026-12-05",
+      "volume": 3795091.0,
+      "liquidity": 967517.0,
+      "end_date": "2026-12-05T14:00:00Z",
+      "categories": [
+        "Esports",
+        "counter strike 2",
+        "Games",
+        "Sports",
+        "PGL Major Singapore 2026",
+        "Swiss Stage",
+        "Stage 3",
+        "Swiss Round 4"
+      ],
+      "outcomes": [
+        {
+          "name": "MOUZ",
+          "prob": 0.9995
+        },
+        {
+          "name": "THE ONE",
+          "prob": 0.9995
+        },
+        {
+          "name": "Over",
+          "prob": 0.9995
+        },
+        {
+          "name": "THE ONE",
+          "prob": 0.9995
+        },
+        {
+          "name": "Under",
+          "prob": 0.9995
+        },
+        {
+          "name": "MOUZ",
+          "prob": 0.9995
+        },
+        {
+          "name": "Under",
+          "prob": 0.9995
+        },
+        {
+          "name": "THE ONE",
+          "prob": 0.9995
+        }
+      ]
+    },
+    {
+      "title": "Pete Hegseth out as Secretary of Defense by...",
+      "slug": "pete-hegseth-out-as-secretary-of-defense-by-december-31",
+      "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31",
+      "volume": 3725320.0,
+      "liquidity": 97727.0,
+      "end_date": "2027-07-01T03:59:00Z",
+      "categories": [
+        "Trump Cabinet",
+        "Geopolitics",
+        "Politics",
+        "Trump",
+        "Iran",
+        "Hegseth",
+        "Post Election",
+        "Cabinet Shakeup",
+        "Pete Hegseth"
+      ],
+      "outcomes": [
+        {
+          "name": "June 30, 2027",
+          "prob": 0.525
+        },
+        {
+          "name": "December 31",
+          "prob": 0.115
+        }
+      ]
+    },
+    {
+      "title": "Another Fed rate hike in 2026?",
+      "slug": "another-fed-rate-hike-in-2026",
+      "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
+      "volume": 3503087.0,
+      "liquidity": 386670.0,
+      "end_date": "2026-12-10T04:59:00Z",
+      "categories": [
+        "Fed",
+        "Economy",
+        "Fed Rates",
+        "CPI Release",
+        "Macro Single",
+        "Economic Policy",
+        "Kevin Warsh"
+      ],
+      "outcomes": [
+        {
+          "name": "Another Fed rate hike in 2026?",
+          "prob": 0.9815
+        }
+      ]
+    },
+    {
+      "title": "Friedrich Merz out as Chancellor of Germany by...?",
+      "slug": "friedrich-merz-out-as-chancellor-of-germany-before-2027",
+      "url": "https://polymarket.com/event/friedrich-merz-out-as-chancellor-of-germany-before-2027",
+      "volume": 3305499.0,
+      "liquidity": 112778.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Politics",
+        "Germany",
+        "World"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2027",
+          "prob": 0.28
+        },
+        {
+          "name": "June 30, 2027",
+          "prob": 0.2
+        },
+        {
+          "name": "March 31, 2027",
+          "prob": 0.081
+        },
+        {
+          "name": "December 31, 2026",
+          "prob": 0.0395
+        },
+        {
+          "name": "September 30, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "October 31, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "November 30, 2026",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "What will Gold (GC) hit__ by end of December?",
+      "slug": "what-will-gold-gc-hit-by-end-of-december",
+      "url": "https://polymarket.com/event/what-will-gold-gc-hit-by-end-of-december",
+      "volume": 3292691.0,
+      "liquidity": 706304.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Gold",
+        "COMEX Gold Features",
+        "Hide From New",
+        "Commodities",
+        "Finance",
+        "Recurring"
+      ],
+      "outcomes": [
+        {
+          "name": "\u2191 $4,500",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 $3,500",
+          "prob": 0.325
+        },
+        {
+          "name": "\u2193 $3,000",
+          "prob": 0.0485
+        },
+        {
+          "name": "\u2193 $2,500",
+          "prob": 0.0105
+        },
+        {
+          "name": "\u2191 $5,000",
+          "prob": 0.009
+        },
+        {
+          "name": "\u2191 $6,000",
+          "prob": 0.0075
+        },
+        {
+          "name": "\u2191 $7,000",
+          "prob": 0.0045
+        },
+        {
+          "name": "\u2191 $15,000",
+          "prob": 0.0025
+        }
+      ]
+    },
+    {
+      "title": "B200 average rental price in December 2026?",
+      "slug": "b200-average-rental-price-in-december-2026",
+      "url": "https://polymarket.com/event/b200-average-rental-price-in-december-2026",
+      "volume": 3281631.0,
+      "liquidity": 576728.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "AI",
+        "B200",
+        "Ornn",
+        "Tech",
+        "NVIDIA",
+        "Compute",
+        "Finance",
+        "Business",
+        "Recurring",
+        "Earn 3.25%",
+        "GPU Prices"
+      ],
+      "outcomes": [
+        {
+          "name": "Above $6.20",
+          "prob": 0.985
+        },
+        {
+          "name": "Above $7.40",
+          "prob": 0.973
+        },
+        {
+          "name": "Above $7.80",
+          "prob": 0.945
+        },
+        {
+          "name": "Above $8.00",
+          "prob": 0.915
+        },
+        {
+          "name": "Above $8.20",
+          "prob": 0.855
+        },
+        {
+          "name": "Above $8.40",
+          "prob": 0.745
+        },
+        {
+          "name": "Above $8.60",
+          "prob": 0.625
+        },
+        {
+          "name": "Above $8.80",
+          "prob": 0.435
+        }
+      ]
+    },
+    {
+      "title": "Will Predict.fun launch a token by ___?",
+      "slug": "will-predictfun-launch-a-token-by",
+      "url": "https://polymarket.com/event/will-predictfun-launch-a-token-by",
+      "volume": 3221562.0,
+      "liquidity": 58676.0,
+      "end_date": "2028-01-01T04:59:00Z",
+      "categories": [
+        "Crypto",
+        "token launch",
+        "Pre-Market",
+        "Predict.fun"
+      ],
+      "outcomes": [
+        {
+          "name": "December 31, 2027",
+          "prob": 0.952
+        },
+        {
+          "name": "September 30, 2027",
+          "prob": 0.9215
+        },
+        {
+          "name": "June 30, 2027",
+          "prob": 0.804
+        },
+        {
+          "name": "March 31, 2027",
+          "prob": 0.7345
+        },
+        {
+          "name": "December 31, 2026",
+          "prob": 0.527
+        },
+        {
+          "name": "December 15, 2026",
+          "prob": 0.105
+        },
+        {
+          "name": "November 30, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "October 31, 2026",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "Who will leave Trump Administration before 2027?",
+      "slug": "who-will-leave-trump-administration-before-2027",
+      "url": "https://polymarket.com/event/who-will-leave-trump-administration-before-2027",
+      "volume": 3189257.0,
+      "liquidity": 247628.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "Politics",
+        "Trump",
+        "Cabinet Shakeup"
+      ],
+      "outcomes": [
+        {
+          "name": "Karoline Leavitt",
+          "prob": 1.0
+        },
+        {
+          "name": "Tulsi Gabbard",
+          "prob": 1.0
+        },
+        {
+          "name": "Pam Bondi",
+          "prob": 1.0
+        },
+        {
+          "name": "Dan Bongino",
+          "prob": 1.0
+        },
+        {
+          "name": "Susie Wiles",
+          "prob": 1.0
+        },
+        {
+          "name": "Lori Chavez-DeRemer",
+          "prob": 1.0
+        },
+        {
+          "name": "Howard Lutnick",
+          "prob": 0.155
+        },
+        {
+          "name": "David Sacks",
+          "prob": 0.1265
+        }
+      ]
+    },
+    {
+      "title": "What price will Hyperliquid hit in 2026?",
+      "slug": "what-price-will-hyperliquid-hit-before-2027",
+      "url": "https://polymarket.com/event/what-price-will-hyperliquid-hit-before-2027",
+      "volume": 3179736.0,
+      "liquidity": 362769.0,
+      "end_date": "2027-01-01T05:00:00Z",
+      "categories": [
+        "hyperliquid",
+        "Crypto",
+        "Yearly",
+        "Hit Price",
+        "Crypto Prices",
+        "Earn 3.25%"
+      ],
+      "outcomes": [
+        {
+          "name": "\u2191 90",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 70",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 65",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 55",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 70",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 70",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 75",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 70",
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "title": "What price will Solana hit in 2026?",
+      "slug": "what-price-will-solana-hit-before-2027",
+      "url": "https://polymarket.com/event/what-price-will-solana-hit-before-2027",
+      "volume": 3167102.0,
+      "liquidity": 934536.0,
+      "end_date": "2027-01-01T05:00:00Z",
+      "categories": [
+        "Yearly",
+        "Solana",
+        "Hit Price",
+        "Crypto",
+        "Crypto Prices",
+        "Earn 3.25%"
+      ],
+      "outcomes": [
+        {
+          "name": "\u2191 120",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 100",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 80",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 90",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2191 70",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 70",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 90",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 80",
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "title": "Next Senate Majority Leader?",
+      "slug": "next-senate-majority-leader-485",
+      "url": "https://polymarket.com/event/next-senate-majority-leader-485",
+      "volume": 3020392.0,
+      "liquidity": 613490.0,
+      "end_date": "2026-11-04T04:59:00Z",
+      "categories": [
+        "Senate",
+        "Elections",
+        "Midterms",
+        "Trump",
+        "US Election",
+        "Politics",
+        "Congress",
+        "World Elections",
+        "Rewards 20, 4.5, 50",
+        "Control & Seats",
+        "Post Election"
+      ],
+      "outcomes": [
+        {
+          "name": "Chuck Schumer",
+          "prob": 0.9825
+        },
+        {
+          "name": "Chris Van Hollen",
+          "prob": 0.003
+        },
+        {
+          "name": "Brian Schatz",
+          "prob": 0.0015
+        },
+        {
+          "name": "John Thune",
+          "prob": 0.0005
+        },
+        {
+          "name": "John Barrasso",
+          "prob": 0.0005
+        },
+        {
+          "name": "Steve Daines",
+          "prob": 0.0005
+        },
+        {
+          "name": "Tom Cotton",
+          "prob": 0.0005
+        },
+        {
+          "name": "Amy Klobuchar",
+          "prob": 0.0005
+        }
+      ]
+    },
+    {
+      "title": "Which movie has biggest opening weekend in 2026?",
+      "slug": "which-movie-has-biggest-opening-weekend-in-2026",
+      "url": "https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026",
+      "volume": 3013459.0,
+      "liquidity": 70917.0,
+      "end_date": "2027-02-01T04:59:00Z",
+      "categories": [
+        "The Odyssey",
+        "Movies",
+        "Culture",
+        "Spider-Man"
+      ],
+      "outcomes": [
+        {
+          "name": "Avengers: Doomsday",
+          "prob": 0.905
+        },
+        {
+          "name": "Spider-Man: Brand New Day",
+          "prob": 0.095
+        },
+        {
+          "name": "Dune: Messiah",
+          "prob": 0.0005
+        },
+        {
+          "name": "Wuthering Heights",
+          "prob": 0.0
+        },
+        {
+          "name": "Scream 7",
+          "prob": 0.0
+        },
+        {
+          "name": "Michael",
+          "prob": 0.0
+        },
+        {
+          "name": "Star Wars: The Mandalorian and Grogu",
+          "prob": 0.0
+        },
+        {
+          "name": "Toy Story 5",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "What price will Bitcoin hit in December?",
+      "slug": "what-price-will-bitcoin-hit-in-december-2026",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026",
+      "volume": 2641540.0,
+      "liquidity": 1217963.0,
+      "end_date": "2027-01-01T05:00:00Z",
+      "categories": [
+        "Bitcoin",
+        "Monthly",
+        "Hit Price",
+        "Crypto",
+        "Crypto Prices",
+        "Recurring"
+      ],
+      "outcomes": [
+        {
+          "name": "\u2193 60,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 57,500",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 55,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 52,500",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 50,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 47,500",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 45,000",
+          "prob": 1.0
+        },
+        {
+          "name": "\u2193 42,500",
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "title": "US recession by end of 2026?",
+      "slug": "us-recession-by-end-of-2026",
+      "url": "https://polymarket.com/event/us-recession-by-end-of-2026",
+      "volume": 2603583.0,
+      "liquidity": 40211.0,
+      "end_date": "2026-12-31T00:00:00Z",
+      "categories": [
+        "Business",
+        "Economy",
+        "Economic Policy",
+        "Macro Graph",
+        "Recurring",
+        "AI Bubble"
+      ],
+      "outcomes": [
+        {
+          "name": "US recession by end of 2026?",
+          "prob": 0.0255
+        }
+      ]
+    },
+    {
+      "title": "H100 average rental price in December 2026?",
+      "slug": "h100-average-rental-price-in-december-2026",
+      "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2026",
+      "volume": 2559726.0,
+      "liquidity": 295806.0,
+      "end_date": "2027-01-01T04:59:00Z",
+      "categories": [
+        "AI",
+        "H100",
+        "Ornn",
+        "Tech",
+        "NVIDIA",
+        "Compute",
+        "Finance",
+        "Business",
+        "Recurring",
+        "Earn 3.25%",
+        "GPU Prices"
+      ],
+      "outcomes": [
+        {
+          "name": "Above $2.40",
+          "prob": 0.986
+        },
+        {
+          "name": "Above $2.50",
+          "prob": 0.984
+        },
+        {
+          "name": "Above $2.60",
+          "prob": 0.967
+        },
+        {
+          "name": "Above $2.70",
+          "prob": 0.895
+        },
+        {
+          "name": "Above $2.80",
+          "prob": 0.79
+        },
+        {
+          "name": "Above $2.90",
+          "prob": 0.625
+        },
+        {
+          "name": "Above $3.00",
+          "prob": 0.465
+        },
+        {
+          "name": "Above $3.10",
+          "prob": 0.345
+        }
+      ]
+    },
+    {
+      "title": "Will Russia capture all of Kostyantynivka by...?",
+      "slug": "will-russia-capture-all-of-kostyantynivka-by",
+      "url": "https://polymarket.com/event/will-russia-capture-all-of-kostyantynivka-by",
+      "volume": 2555645.0,
+      "liquidity": 63037.0,
+      "end_date": "2027-07-01T03:59:00Z",
+      "categories": [
+        "Politics",
+        "Ukraine Map",
+        "Geopolitics"
+      ],
+      "outcomes": [
+        {
+          "name": "June 30, 2027",
+          "prob": 0.415
+        },
+        {
+          "name": "March 31, 2027",
+          "prob": 0.19
+        },
+        {
+          "name": "December 31",
+          "prob": 0.04
+        },
+        {
+          "name": "July 31",
+          "prob": 0.0
+        },
+        {
+          "name": "September 30",
+          "prob": 0.0
+        },
+        {
+          "name": "August 31",
+          "prob": 0.0
+        },
+        {
+          "name": "October 31",
+          "prob": 0.0
+        },
+        {
+          "name": "November 30",
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "title": "H100 average rental price in January 2027?",
+      "slug": "h100-average-rental-price-in-january-2027",
+      "url": "https://polymarket.com/event/h100-average-rental-price-in-january-2027",
+      "volume": 2482828.0,
+      "liquidity": 412956.0,
+      "end_date": "2027-02-01T04:59:00Z",
+      "categories": [
+        "AI",
+        "H100",
+        "Ornn",
+        "Tech",
+        "NVIDIA",
+        "Compute",
+        "Finance",
+        "Business",
+        "Recurring",
+        "Earn 3.25%",
+        "GPU Prices"
+      ],
+      "outcomes": [
+        {
+          "name": "Above $1.50",
+          "prob": 0.9775
+        },
+        {
+          "name": "Above $2.10",
+          "prob": 0.9515
+        },
+        {
+          "name": "Above $2.30",
+          "prob": 0.915
+        },
+        {
+          "name": "Above $2.40",
+          "prob": 0.875
+        },
+        {
+          "name": "Above $2.50",
+          "prob": 0.82
+        },
+        {
+          "name": "Above $2.60",
+          "prob": 0.805
+        },
+        {
+          "name": "Above $2.70",
+          "prob": 0.725
+        },
+        {
+          "name": "Above $2.80",
+          "prob": 0.625
+        }
+      ]
+    },
+    {
+      "title": "Next US-Iran senior diplomatic meeting by...?",
+      "slug": "next-us-iran-senior-diplomatic-meeting-byptptpt",
+      "url": "https://polymarket.com/event/next-us-iran-senior-diplomatic-meeting-byptptpt",
+      "volume": 2452610.0,
+      "liquidity": 67101.0,
+      "end_date": "2027-03-31T23:59:00Z",
+      "categories": [
+        "Iran",
+        "meet",
+        "Trump",
+        "Vance",
+        "US-Iran",
+        "meeting",
+        "Politics",
+        "Peace Deal",
+        "Geopolitics",
+        "U.S. x Iran",
+        "Iran Ceasefire",
+        "Diplomatic meeting"
+      ],
+      "outcomes": [
+        {
+          "name": "March 31, 2027",
+          "prob": 0.395
+        },
+        {
+          "name": "February 28, 2027",
+          "prob": 0.285
+        },
+        {
+          "name": "January 31, 2027",
+          "prob": 0.18
+        },
+        {
+          "name": "December 31, 2026",
+          "prob": 0.105
+        },
+        {
+          "name": "September 24, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "September 30, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "October 31, 2026",
+          "prob": 0.0
+        },
+        {
+          "name": "October 5, 2026",
+          "prob": 0.0
+        }
+      ]
+    }
+  ]
+}
